@@ -1,0 +1,10 @@
+{
+  "name": "COUI 凝光插件源",
+  "plugins": [
+    {
+      "id": "coui-ningguang",
+      "path": "coui-ningguang",
+      "tags": ["主题", "凝光", "外观", "appearance", "theme"]
+    }
+  ]
+}

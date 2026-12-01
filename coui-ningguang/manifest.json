@@ -1,0 +1,15 @@
+{
+  "id": "coui-ningguang",
+  "name": "COUI 凝光",
+  "version": "2.0.0",
+  "description": "凝光视效主题：深浅两套配色、背景流动光斑、播放栏轮廓光与扫光，可调凝光强度。",
+  "author": "本鲨",
+  "main": "index.js",
+  "capabilities": {
+    "theme": true
+  },
+  "requires": {
+    "echoMusicVersion": ">=2.3.2-beta.7"
+  },
+  "tags": ["主题", "凝光", "外观"]
+}
